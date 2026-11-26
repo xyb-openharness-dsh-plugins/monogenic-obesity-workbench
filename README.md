@@ -4,6 +4,10 @@
 
 这是接入骨架，尚未实现真实业务。初始化后先将 [项目设计提示词](docs/DESIGN-PROMPT.md) 交给当前Agent；它应展示实际路径并以已有用户/场景/流程素材对齐设计者、研究与取舍原则。癌种项目另有 [完整专用提示词](prompts/NEW-CANCER-WORKBENCH.md)。需求见 [BRIEF](docs/BRIEF.md)，规格见 [SPEC](docs/SPEC.md)，任务见 [TASKS](docs/TASKS.md)；先读 [AGENTS](AGENTS.md)。CLI输出交接与首问，实际对话由Agent接续。
 
+## 疾病概要
+
+单基因非综合征性肥胖（Monogenic Non-syndromic Obesity）是由于瘦素-黑皮质素（Leptin-Melanocortin）下丘脑能量调节通路中单一基因（如 `LEPR`、`MC4R`、`POMC`、`PCSK1`、`LEP` 等）致病性变异引起的早发重度肥胖，典型表现为婴幼儿期起病的显著食欲亢进（hyperphagia）与体重快速增长。工作台顶栏「`?`」与首页卡片均提供整页疾病概要（定义、医学资料与指南、治疗全景、发展趋势），所有资料均附可核实官方来源且仅作信息整理、不替代专科医生诊断。
+
 ## 开发顺序
 
 先共创SPEC和候选数据关系，再交付HTML交互工作台；由用户确认对应版本/模块后，复核SCHEMA/API并实现生产功能。确认记录见docs/PROTOTYPE-REVIEW.md；模型不依赖前端Tab/流程。模板骨架不是业务已确认。

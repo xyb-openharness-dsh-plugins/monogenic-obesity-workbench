@@ -477,6 +477,7 @@
       }).join('') + '</g>';
     }
 
+    var placedLabels = [];
     var seriesSvg = selected.map(function (code, idx) {
       var def = D.METRIC_DEFS.find(function (m) { return m.code === code; });
       if (!def) return '';
@@ -497,7 +498,16 @@
         ? '<path class="line" data-code="' + esc(code) + '" d="' + smoothPath(coords) + '" stroke="' + color + '" />'
         : '';
       var dots = coords.map(function (c, i) {
-        var label = i === coords.length - 1 ? ('<text class="delta-tag" x="' + Math.min(CW - MR - 54, c[0] + 7).toFixed(1) + '" y="' + (c[1] - 6).toFixed(1) + '">' + esc(def.title.split(' ').pop() + ' ' + c[2].value) + '</text>') : '';
+        var label = '';
+        if (i === coords.length - 1) {
+          var lx = Math.min(CW - MR - 74, c[0] + 7);
+          var ly = c[1] - 8;
+          while (placedLabels.some(function (pl) { return Math.abs(pl.x - lx) < 110 && Math.abs(pl.y - ly) < 18; })) {
+            ly -= 18;
+          }
+          placedLabels.push({ x: lx, y: ly });
+          label = '<text class="delta-tag" x="' + lx.toFixed(1) + '" y="' + ly.toFixed(1) + '">' + esc(def.title.split(' ')[0] + ' ' + c[2].value) + '</text>';
+        }
         return '<circle class="pt" cx="' + c[0].toFixed(1) + '" cy="' + c[1].toFixed(1) + '" r="5" fill="' + color + '" data-action="pin-point" data-id="' + esc(c[2].id) + '" />' + label;
       }).join('');
       return pathEl + dots;
