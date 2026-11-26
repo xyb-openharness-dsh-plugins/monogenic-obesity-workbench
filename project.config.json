@@ -1,0 +1,18 @@
+{
+  "packageName": "@xyb-community/monogenic-obesity-workbench",
+  "title": "小衡宝工作台 · 单基因非综合征性肥胖",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/monogenic-obesity-workbench",
+  "description": "单基因非综合征性肥胖（LEPR/MC4R/POMC/PCSK1/LEP）患者与家长工作台：基因通路溯源、BMI SDS 与食欲趋势、Setmelanotide 用药记录、代谢随访与临床研究匹配",
+  "slug": "monogenic-obesity",
+  "targetUsers": "单基因非综合征性肥胖患儿家长（代记主体）及成年患者与照护者",
+  "scenario": "早发重度肥胖基因分型整理、BMI SDS 与饥饿评分随访、Setmelanotide 疗程与不良反应记录、临床研究线索核对",
+  "completion": "M0-M9 全周期可安装交付并跑通数据目录、临床研究、档案新建与 MinerU 解析闭环",
+  "coreFlow": [
+    "基因通路与分型建档",
+    "BMI SDS与食欲双轨记录",
+    "Setmelanotide与代谢随访",
+    "临床研究匹配与就诊提问清单"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.65
+}

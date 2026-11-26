@@ -1,0 +1,5 @@
+- insert:
+    - id: monogenic-obesity-main
+      name: "@xyb-community/monogenic-obesity-workbench"
+      config:
+        root: !!js dshHomePath('monogenic-obesity')

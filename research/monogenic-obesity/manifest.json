@@ -1,0 +1,76 @@
+{
+  "topic": "monogenic obesity (LEPR/POMC/PCSK1/MC4R/LEP)",
+  "year": "2026",
+  "snapshotDate": "2026-11-26",
+  "tool": "unified-trial-mcp @ /Users/qinxiaoqiang/Downloads/unified_search_trials/dist/src/cli/main.js",
+  "queries": [
+    {
+      "keyword": "monogenic obesity",
+      "note": "英文标准名"
+    },
+    {
+      "keyword": "setmelanotide",
+      "note": "MC4R 靶向激动剂"
+    },
+    {
+      "keyword": "LEPR obesity",
+      "note": "LEPR 通路"
+    },
+    {
+      "keyword": "POMC obesity",
+      "note": "POMC 通路"
+    },
+    {
+      "keyword": "MC4R obesity",
+      "note": "MC4R 通路"
+    },
+    {
+      "keyword": "单基因肥胖",
+      "note": "中文标准名"
+    }
+  ],
+  "perSourceLimit": 25,
+  "recordCount": 89,
+  "relevantCount": 35,
+  "dbCount": 89,
+  "sourceStatusRows": 41,
+  "channels": [
+    {
+      "sourceId": "chinadrugtrials",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "xyb_chinadrugtrials_archive",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "chictr_online",
+      "state": "FAILED"
+    },
+    {
+      "sourceId": "chictr_pancreatic_archive",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "ctv",
+      "state": "SUCCESS"
+    },
+    {
+      "sourceId": "ictrp",
+      "state": "NEEDS_SETUP"
+    }
+  ],
+  "honesty": {
+    "offlineCorpora": "仅记录真实 MCP 在线通道终态，FAILED/TIMEOUT 不计入已查过",
+    "statusWording": "登记 ≠ 有效 ≠ 安全 ≠ 可入组；状态一律\"登记状态，未核实\"",
+    "mergeRule": "仅同一登记号（NCT/ChiCTR/CDE 等）合并，其余并排保留来源"
+  },
+  "files": {
+    "trials-2026.jsonl": {
+      "sha256": "7627c778fa34508ad8e4c993bef821fdd6115b2339afbd32f5348de321db8e88"
+    },
+    "monogenic-obesity_trials_2026.sqlite": {
+      "sha256": "ae2cd3c1757f7f73d537a12e533cb7225bb0b6e34ec41130dbccf094eaba2e55"
+    }
+  }
+}
