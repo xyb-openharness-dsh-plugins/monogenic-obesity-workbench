@@ -6,7 +6,17 @@
 
 ## 疾病概要
 
-单基因非综合征性肥胖（Monogenic Non-syndromic Obesity）是由于瘦素-黑皮质素（Leptin-Melanocortin）下丘脑能量调节通路中单一基因（如 `LEPR`、`MC4R`、`POMC`、`PCSK1`、`LEP` 等）致病性变异引起的早发重度肥胖，典型表现为婴幼儿期起病的显著食欲亢进（hyperphagia）与体重快速增长。工作台顶栏「`?`」与首页卡片均提供整页疾病概要（定义、医学资料与指南、治疗全景、发展趋势），所有资料均附可核实官方来源且仅作信息整理、不替代专科医生诊断。
+### 定义
+单基因非综合征性肥胖（Monogenic Non-syndromic Obesity）是由于瘦素-黑皮质素（Leptin-Melanocortin）下丘脑能量调节通路中单一基因（如 `LEPR`、`MC4R`、`POMC`、`PCSK1`、`LEP` 等）致病性变异引起的早发重度肥胖，典型表现为婴幼儿期起病的显著食欲亢进（hyperphagia）与体重快速增长。
+
+### 医学资料规范和指南情况
+本台整合 Orphanet（ORPHA:98267 / ORPHA:77828）、OMIM 与 Endocrine Society《Pediatric Obesity—Assessment, Treatment, and Prevention》临床指南，区分基因检测报告确认位点（ACMG 致病/可能致病）与临床意义未明变异（VUS）。
+
+### 目前治疗全景概要
+核心围绕多学科结构化饮食与食物环境管理、代谢并发症监测，以及针对 `LEPR`/`POMC`/`PCSK1` 双等位基因缺陷及 Bardet-Biedl 综合征的 MC4R 激动剂 Setmelanotide（FDA/EMA 批准）靶向干预。
+
+### 发展趋势
+更多口服或长效 MC4R 激动剂及基因通路研究持续推进；工作台顶栏「`?`」与首页卡片均提供整页疾病概要，所有资料均附官方来源且仅作信息整理、不替代专科医生诊断。
 
 ## 开发顺序
 
